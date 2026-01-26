@@ -1,5 +1,3 @@
-# Client Meeting Notes
-
 ## Meeting 1 - Jan 14, 2026
 **Attendees**: Aryan, Sam, Monark Team
 
