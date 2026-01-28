@@ -1,5 +1,4 @@
 # Meeting 1 - Jan 14, 2026
-**Attendees**: Aryan, Sam, Monark Team
 
 ## Pre-Meeting Notes
 - Talk about UI
