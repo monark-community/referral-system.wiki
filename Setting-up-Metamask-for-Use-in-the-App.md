@@ -12,11 +12,11 @@ You probably want to create a 'real' wallet as it can be useful and opens the ex
 
 Open the browser extension and in the top left click the drop down to open the accounts linked in this Metamask.
 
-![alt](url)
+![Metamask-Dropdown](https://github.com/monark-community/referral-system/blob/main/docs/DocImages/Metamask-Dropdown.png)
 
 Click Add Wallet > Import an account
 
-![alt](url)
+![Metamask-AddWallet](https://github.com/monark-community/referral-system/blob/main/docs/DocImages/Metamask-AddWallet.png)
 
 Assuming you have [created a Hardhat test node](https://github.com/monark-community/referral-system/wiki/Deploying-Test-Smart-Contracts#hardhat-test-node) then in the terminal where you created the local chain, it will have printed several test accounts. Copy any of the private keys into the private key prompt in Metamask. You now have that account from your local node in Metamask.
 
@@ -24,17 +24,17 @@ Assuming you have [created a Hardhat test node](https://github.com/monark-commun
 
 Click the network dropdown (it most likely is set to Etherium) 
 
-![alt](url)
+![Metamask-NetworkDropdown](https://github.com/monark-community/referral-system/blob/main/docs/DocImages/Metamask-NetworkDropdown.png)
 
 Go to Custom and click 'Add Custom Network'
 
-![alt](url)
+![Metamask-CustomNetwork](https://github.com/monark-community/referral-system/blob/main/docs/DocImages/Metamask-CustomNetwork.png)
 
 Enter a name, 127.0.0.1:8545 as the RPC URL (this is hardhats default port on localhost), Hardhat's chain ID 31337, and ETH as the currency symbol, then save
 
-![alt](url)
+![Metamask-NetworkOptions](https://github.com/monark-community/referral-system/blob/main/docs/DocImages/Metamask-NetworkOptions.png)
 
 Now making sure to have the imported account from the local chain selected, and the hardhat network selected, the user should now have 10,000 ETH (or close) in the tokens section which is the default given on startup of the chain
 
-
+![Metamask-FinalState](https://github.com/monark-community/referral-system/blob/main/docs/DocImages/Metamask-FinalState.png)
 
