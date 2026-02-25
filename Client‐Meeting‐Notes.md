@@ -36,3 +36,17 @@
 
 **Next meeting**: Feb 25, 2026
 
+
+# Meeting 4 - Feb 25, 2026
+
+## Pre-Meeting Notes
+- Demo login implementation with MetaMask wallet
+- Show smart contract integration (joining referral program)
+- Ask about improving email verification implementation
+
+## Key Updates
+- ✅ Demoed login implementation using MetaMask wallet with an imported account
+- ✅ Showed smart contract interactions (e.g., joining the referral program)
+- 📋 Discussed improvements for the email verification implementation
+
+**Next meeting**: Mar 11, 2026
