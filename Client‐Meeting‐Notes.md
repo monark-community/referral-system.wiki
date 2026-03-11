@@ -50,3 +50,18 @@
 - 📋 Discussed improvements for the email verification implementation
 
 **Next meeting**: Mar 11, 2026
+
+# Meeting 5 - Mar 11, 2026
+
+## Pre-Meeting Notes
+- Demo new implmentations such as points, invites and other smaller features
+- update on next steps with the app (points, milestones, anything else)
+
+## Key Updates
+- ✅ Demoed new features
+- ✅ Plan for next steps - rewards and points deemed less critical, same level as say trust score - will implement
+- 📋 Update Terms of Service workflow
+- 📋 Look at API documentation
+- 📋 Look at dockerization
+
+**Next meeting**: Mar 11, 2026
