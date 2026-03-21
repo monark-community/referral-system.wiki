@@ -64,4 +64,4 @@
 - 📋 Look at API documentation
 - 📋 Look at dockerization
 
-**Next meeting**: Mar 11, 2026
+**Next meeting**: Mar 25, 2026
