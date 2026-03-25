@@ -19,7 +19,7 @@
 
 ## Key Updates
 - Thought the first issues were good
-- Login is done with Metamask wallet as well as email
+- Login is done with MetaMask wallet as well as email
 
 **Next meeting**: Feb 11, 2026
 
@@ -54,7 +54,7 @@
 # Meeting 5 - Mar 11, 2026
 
 ## Pre-Meeting Notes
-- Demo new implmentations such as points, invites and other smaller features
+- Demo new implementations such as points, invites and other smaller features
 - update on next steps with the app (points, milestones, anything else)
 
 ## Key Updates
@@ -65,3 +65,19 @@
 - 📋 Look at dockerization
 
 **Next meeting**: Mar 25, 2026
+
+Meeting 6 - Mar 25, 2026
+Pre-Meeting Notes
+
+Demo API documentation, desktop/mobile responsive view, and sign-up process with Terms & Conditions
+Demo referral invites with pending states and related tests
+Email verification
+Discuss next steps and planning for remaining semester
+
+Key Updates
+
+✅ Sam demoed referral invites with pending states and the tests he wrote
+✅ Aryan demoed the API documentation, desktop/mobile responsive view, and the sign-up process incorporating Terms & Conditions
+✅ Peter demoed email verification
+📋 As a group, come up with a list of paid software tools needed for fall. Lucas mentioned the team has a budget and it takes 2~3 weeks for approval, so this needs to be ready by the next (final) client meeting of the semester
+Next meeting: Apr 8, 2026
