@@ -81,3 +81,34 @@
 - 📋 As a group, come up with a list of paid software tools needed for fall. Lucas mentioned the team has a budget and it takes 2~3 weeks for approval, so this needs to be ready by the next (final) client meeting of the semester
 
 **Next meeting**: Apr 8, 2026
+
+
+
+# ------ Term 2 ------
+
+# Meeting 7 - Sept. 22, 2026
+
+## Pre-Meeting Notes
+- Discuss new scope, new term goals
+
+## Key Updates
+- Went through all feedback - document is now used as suggestions for several possible goals
+- Discussed the most important goals to the client considering both value and risk
+- Gathered a plan to have tasks to complete the next sprint as well as tasks to plan more and get back to the client
+
+**Next meeting**: Oct. 6, 2026
+
+# Meeting 7 - Oct. 6, 2026
+
+## Pre-Meeting Notes
+- Review the low risk two tier system developed and gather any feedback
+- Discuss the technical and detail aspects of future campaign tasks (enough to get started)
+
+## Key Updates
+- The two tier system (for now only in the context referrals as campaigns is not complete) meets the goals
+- Discussed the proposed entity structure of the campaigns and the client approved
+- Clients highlight the ability of the app to be used in general with API and external web apps having access to the app functions
+- Discussed a transparent logs of transactions and actions
+- Follow up with a concrete example flow for a campaign
+
+**Next meeting**: Oct. 20, 2026
