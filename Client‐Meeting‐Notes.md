@@ -112,3 +112,18 @@
 - Follow up with a concrete example flow for a campaign
 
 **Next meeting**: Oct. 20, 2026
+
+# Meeting 8 - Oct. 20, 2026
+
+## Pre-Meeting Notes
+- Show progress on the campaign side: API/backend and smart contracts
+- Go over the testing done so far
+- Agree on next steps and what to demo at the next meeting
+
+## Key Updates
+- Showed the campaign API/backend and smart contracts built so far
+- Went through the testing completed so far on the campaign work (contract tests and end-to-end tests)
+- Next steps: complete the campaign frontend and start on private campaigns
+- Goal: have a working campaign flow ready to demo at the next client meeting
+
+**Next meeting**: Nov. 3, 2026
