@@ -127,3 +127,18 @@
 - Goal: have a working campaign flow ready to demo at the next client meeting
 
 **Next meeting**: Nov. 3, 2026
+
+# Meeting 8 - Nov. 4, 2026
+
+## Pre-Meeting Notes
+- Show progress on the campaign side: UI Dashboards and Campaign Types
+- Go over the testing done so far
+- Agree on what a final product looks like
+
+## Key Updates
+- Showed the campaign API/backend and smart contracts built so far
+- Went through the testing completed so far on the campaign work (contract tests and end-to-end tests)
+- Next steps: start wrapping up development
+- Have documentations and demos ready for handoff 
+- Follow Up: Lock down the deployment expectations
+**Next meeting**: Nov. 17, 2026
